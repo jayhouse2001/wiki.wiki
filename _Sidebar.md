@@ -1,1 +1,1 @@
-what is sidebar?
+https://github.com/jayhouse2001/wiki/wiki/Standford-Swift-(cs193p)
